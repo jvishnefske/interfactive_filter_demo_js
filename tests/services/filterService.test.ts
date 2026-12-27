@@ -6,8 +6,8 @@ import {
     applyKalmanFilter,
     initialUKF,
     applyUKF
-} from './filterService';
-import type { Coordinates } from '../types';
+} from '../../services/filterService';
+import type { Coordinates } from '../../types';
 
 describe('FilterService', () => {
     describe('Low-Pass Filter', () => {

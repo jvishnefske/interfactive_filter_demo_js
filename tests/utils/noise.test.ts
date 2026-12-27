@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { gaussianNoise, addNoiseToCoordinates } from './noise';
+import { gaussianNoise, addNoiseToCoordinates } from '../../utils/noise';
 
 describe('Noise Utilities', () => {
     describe('gaussianNoise', () => {
