@@ -8,7 +8,7 @@ import {
     mat_identity,
     mat_inv_2x2,
     mat_cholesky
-} from './matrix';
+} from '../../utils/matrix';
 
 describe('Matrix Utilities', () => {
     describe('mat_add', () => {
